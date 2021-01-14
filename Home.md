@@ -81,6 +81,7 @@ Here are th resaults:
 Graphs_With_Random_Position:
 
 ![Graphs_With_Random_Position](https://user-images.githubusercontent.com/66211258/104649099-d60dc880-56bc-11eb-81db-23e91b39dff2.png)
+![Table](https://user-images.githubusercontent.com/66211258/104649303-31d85180-56bd-11eb-9766-80a60cca1713.png)
 
 
 Graphs_On_A_Circle:
