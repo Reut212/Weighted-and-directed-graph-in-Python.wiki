@@ -80,7 +80,7 @@ Here are th resaults:
 
 Graphs_With_Random_Position:
 
-![](![Graphs_With_Random_Position](https://user-images.githubusercontent.com/66211258/104648498-e2455600-56bb-11eb-844d-a3c8eb3e5f1f.png))
+
 
 Graphs_On_A_Circle:
 
